@@ -1,0 +1,26 @@
+# 编译产物
+*.ptx
+*.cubin
+*.o
+*.so
+*.d
+
+# 可执行文件（无扩展名，按需追加具体名字）
+vecAddDrv
+vecAdd
+*.exe
+
+# 构建目录
+build/
+bin/
+
+# 编辑器/系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# nsys/nvprof 导出
+*.nsys-rep
+*.qdrep
